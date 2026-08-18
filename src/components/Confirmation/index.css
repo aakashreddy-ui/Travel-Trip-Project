@@ -1,0 +1,59 @@
+.confirmation-container {
+  width: 100%;
+  max-width: 620px;
+}
+
+.confirmation-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 35px 40px;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.detail span {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.detail p {
+  color: #475569;
+  font-size: 14px;
+  margin: 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.buttons button {
+  border: none;
+  padding: 9px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.previous-button {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.cancel-button {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.next-button {
+  background-color: #2563eb;
+  color: #ffffff;
+}

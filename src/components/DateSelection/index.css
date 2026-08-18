@@ -1,0 +1,60 @@
+.date-container {
+  width: 100%;
+  max-width: 620px;
+}
+
+.date-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 40px;
+}
+
+.date-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.date-input label {
+  color: #334155;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.date-input input {
+  height: 40px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0 10px;
+  outline: none;
+}
+
+.error-message {
+  color: #dc2626;
+  text-align: center;
+  font-size: 13px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.buttons button {
+  border: none;
+  padding: 9px 17px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.previous-button {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.next-button {
+  background-color: #2563eb;
+  color: #ffffff;
+}

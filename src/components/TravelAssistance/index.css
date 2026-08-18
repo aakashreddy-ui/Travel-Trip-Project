@@ -1,0 +1,54 @@
+.assistance-container {
+  width: 100%;
+  max-width: 620px;
+}
+
+.assistance-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 40px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.assistance-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.assistance-options label {
+  color: #334155;
+  font-size: 14px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.buttons button {
+  border: none;
+  padding: 9px 17px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.previous-button {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.next-button {
+  background-color: #2563eb;
+  color: #ffffff;
+}

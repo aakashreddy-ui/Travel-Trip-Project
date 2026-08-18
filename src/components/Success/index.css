@@ -1,0 +1,37 @@
+.success-card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  text-align: center;
+  padding: 50px 30px;
+  box-sizing: border-box;
+}
+
+.success-card img {
+  width: 55px;
+  height: 55px;
+}
+
+.success-card h2 {
+  color: #334155;
+  /* font-family: Caveat, cursive; */
+   font-family: Caveat;
+  font-size: 32px;
+  margin: 20px 0 5px;
+}
+
+.success-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0 0 25px;
+}
+
+.success-card button {
+  border: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 9px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}

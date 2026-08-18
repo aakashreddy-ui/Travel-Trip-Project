@@ -1,0 +1,75 @@
+.guests-container {
+  width: 100%;
+  max-width: 620px;
+}
+
+.guests-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 35px 40px;
+}
+
+.guest-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.guest-row h3 {
+  margin: 0 0 4px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.guest-row p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.counter button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.counter span {
+  color: #334155;
+  min-width: 15px;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.buttons button {
+  border: none;
+  padding: 9px 17px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.previous-button {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.next-button {
+  background-color: #2563eb;
+  color: #ffffff;
+}

@@ -1,0 +1,97 @@
+.travel-page {
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  box-sizing: border-box;
+  font-family: Roboto, sans-serif;
+}
+
+.travel-container {
+  width: 100%;
+  max-width: 1050px;
+  min-height: 650px;
+  display: flex;
+  background-color: #304766;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* LEFT SIDEBAR */
+
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  padding: 35px 30px;
+  box-sizing: border-box;
+}
+
+.sidebar h1 {
+  margin: 0;
+  /* font-family: Caveat, cursive; */
+  font-family: Caveat;
+  font-size: 30px;
+  color: #334155;
+}
+
+.steps {
+  margin-top: 65px;
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #334155;
+}
+
+.step-item p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.step-number {
+  width: 30px;
+  height: 30px;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #64748b;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.step-item img {
+  width: 30px;
+  height: 30px;
+}
+
+.active-step {
+  color: #2563eb;
+}
+
+.active-step .step-number {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+/* RIGHT CONTENT */
+
+.main-content {
+  flex: 1;
+  min-height: 650px;
+  background-color: #304766;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
